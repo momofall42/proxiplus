@@ -1,0 +1,12 @@
+form{display: flex;;flex-direction: column;margin-top: 50px;line-height: 30px;width: 100%;justify-content: center;align-items: center;}
+:root {
+    --fond: #f5f0e7;
+    --sable: #e2dccf;
+    --texte: #2e1d1f;
+    --texte-doux: #5c4a4c;
+    --orange: #c8400c;
+    --ambre: #f0a83c;
+  }
+  body { font-family: Inter, system-ui, sans-serif; background: var(--fond); color: var(--texte); line-height: 1.4; }
+input{width: 50%;}
+#submit{width: 25%; margin-top: 60px;height: 30px;background-color: var(--orange);}

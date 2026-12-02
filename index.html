@@ -3,50 +3,65 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MBCA - Trouvez un prestataire</title>
+<title>ProxiPlus - Trouver un prestataire de services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="form.html">
 </head>
 <body>
 
-<header>
-  <h1> projet-MBCA</h1>
-  <div class="descr">
-    <div id="Trouver">Trouver un</div>
-    <div id="prestataire">prestataire de services</div>
-    <div id="près">près de chez vous</div>
-  </div>
-  <a href="#inscription">Dépôt de dossier</a>
-
+<header class="entete">
+  <a class="logo" href="#">Proxi<span>Plus</span></a>
+  <a class="bouton principal" href="form.html">Dépôt de dossier</a>
 </header>
 
-<main>
-  <h2>Trouver un prestataire</h2>
-  <div class="allcards">
-  <div class="carte">
-    <div class="photo"><img src="img/3b614ae5-0d78-4574-957c-bc11137529eb.png" alt="plombier"></div>
-    <div class="present-emp">
-      <div class="plomb">PLOMBIER</div>
-      <div class="loc">📍Ouakam, Touba Renaissance</div>
-      <div class="details"><a href="plomb.html" class="cardlink">détails</a></div>
+<main class="conteneur">
+  <section class="accueil">
+    <h1>Trouver un <strong>prestataire de services</strong> près de chez vous</h1>
+    <p>Plombiers, électriciens et aides à domicile à Ouakam, Touba Renaissance.</p>
+    <div class="actions">
+      <a class="bouton principal" href="#prestataires">Voir les prestataires</a>
+      <a class="bouton" href="form.html">Dépôt de dossier</a>
     </div>
-  </div>
-  <div class="carte2">
-    <div class="photo"><img src="img/51ec3046-27c1-4230-b9ab-3dd33d1c7c5b.png" alt="plombier"></div>
-    <div class="present-emp">
-      <div class="plomb">AIDE A DOMICILE</div>
-      <div class="loc">📍Ouakam, Touba Renaissance</div>
-      <div class="details"><a href="aide.html" class="cardlink">détails</a></div>
+  </section>
+
+  <section id="prestataires">
+    <h2>Trouver un prestataire</h2>
+    <div class="grille">
+
+      <article class="carte">
+        <div class="photo"><img src="img/3b614ae5-0d78-4574-957c-bc11137529eb.png" alt="plombier"></div>
+        <div class="infos">
+          <h3>Plombier</h3>
+          <p class="lieu"><svg viewBox="0 0 24 24" fill="none" stroke="#c8400c" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Ouakam, Touba Renaissance</p>
+          <a class="bouton" href="plomb.html">Détails</a>
+        </div>
+      </article>
+
+      <article class="carte">
+        <div class="photo"><img src="img/51ec3046-27c1-4230-b9ab-3dd33d1c7c5b.png" alt="menagere"></div>
+        <div class="infos">
+          <h3>Aide à domicile</h3>
+          <p class="lieu"><svg viewBox="0 0 24 24" fill="none" stroke="#c8400c" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Parcelles assainies</p>
+          <a class="bouton" href="aide.html">Détails</a>
+        </div>
+      </article>
+
+      <article class="carte">
+        <div class="photo"><img src="img/d503729c-b268-44f7-891a-bdf4249ddcd5.png" alt="electricien"></div>
+        <div class="infos">
+          <h3>Électricien</h3>
+          <p class="lieu"><svg viewBox="0 0 24 24" fill="none" stroke="#c8400c" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>YOFF</p>
+          <a class="bouton" href="elec.html">Détails</a>
+        </div>
+      </article>
+
     </div>
-  </div>
-  <div class="carte3">
-    <div class="photo3"><img src="img/d503729c-b268-44f7-891a-bdf4249ddcd5.png" alt="plombier" class="img3"></div>
-    <div class="present-emp">
-      <div class="plomb">ELECTRICIEN</div>
-      <div class="loc">📍Ouakam, Touba Renaissance</div>
-      <div class="details"><a href="elec.html" class="cardlink">détails</a></div>
-    </div>
-  </div>
-</div>
+  </section>
 </main>
+
+<footer id="depot">ProxiPlus · Version MVP · Dakar</footer>
+
 </body>
 </html>
